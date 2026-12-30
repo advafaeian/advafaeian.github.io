@@ -50,7 +50,7 @@ params:
   homeInfoParams:
     Title: "\U0001F44B Welcome to Ahmad's Log"
     Content: "
-    Hi, I’m Ahmad Vafaeian, M.D.. This blog is where I document my learning journey in machine learning, sharing code snippets, projects, and insights I pick up along the way, though sometimes with a bit of delay. \U0001F34F 
+    Hi, I’m Ahmad Vafaeian, MD. This blog is where I share notes, code snippets, and projects in machine learning, along with whatever else I pick up along the way. \U0001F34F
     "
 
   socialIcons:
